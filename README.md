@@ -25,11 +25,13 @@
 ## Array
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 ## Matrix
 |  |
@@ -38,6 +40,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
 ## Greedy
 |  |
@@ -51,4 +54,8 @@
 |  |
 | ------- |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
