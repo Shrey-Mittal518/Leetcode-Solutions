@@ -21,4 +21,16 @@
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Array
+|  |
+| ------- |
+| [0931-minimum-falling-path-sum](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0931-minimum-falling-path-sum](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
+## Matrix
+|  |
+| ------- |
+| [0931-minimum-falling-path-sum](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 <!---LeetCode Topics End-->
