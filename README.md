@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
+| [2235-add-two-integers](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/2235-add-two-integers) |
 | [3894-traffic-signal-color](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
