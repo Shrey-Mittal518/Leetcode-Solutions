@@ -26,6 +26,7 @@
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
@@ -50,6 +51,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
 ## Heap (Priority Queue)
 |  |
@@ -59,4 +61,20 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
