@@ -47,6 +47,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
 ## Greedy
@@ -87,4 +88,8 @@
 | ------- |
 | [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
