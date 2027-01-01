@@ -28,6 +28,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
@@ -54,6 +55,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
 ## Heap (Priority Queue)
 |  |
@@ -67,6 +69,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -76,8 +79,10 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
