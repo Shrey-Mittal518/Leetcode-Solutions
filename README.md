@@ -10,6 +10,7 @@
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
@@ -73,6 +74,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/0229-majority-element-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shrey-Mittal518/Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
